@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191627"/>
+      <stop offset="42%" stop-color="#4d242a"/>
+      <stop offset="100%" stop-color="#09070a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="36%" r="36%">
+      <stop offset="0%" stop-color="#ecc581" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#e55d47" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#09070a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg)"/>
+  <circle cx="300" cy="330" r="240" fill="url(#sun)"/>
+  <circle cx="300" cy="330" r="95" fill="#ecc581" opacity="0.25"/>
+  <polygon points="0,630 140,420 260,570 390,380 510,540 600,470 600,900 0,900" fill="#120c14"/>
+  <polygon points="0,720 190,560 340,680 490,540 600,640 600,900 0,900" fill="#09070b"/>
+  <rect x="48" y="64" width="128" height="30" rx="15" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)"/>
+  <text x="112" y="84" text-anchor="middle" fill="#ecc581" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="2">FANTASY</text>
+  <text x="300" y="768" text-anchor="middle" fill="#fff7ed" font-family="system-ui,sans-serif" font-size="68" font-weight="800" letter-spacing="10">SINTEL</text>
+  <text x="300" y="822" text-anchor="middle" fill="#ecc581" font-family="system-ui,sans-serif" font-size="15" letter-spacing="4">2010 · CC BY 3.0 · 1080P</text>
+</svg>

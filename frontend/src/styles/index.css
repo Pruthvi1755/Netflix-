@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #06060a;
+    color: #f4f4f5;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Outfit', system-ui, sans-serif;
+  }
+}
+
+.glass-panel {
+  background: rgba(14, 14, 21, 0.72);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-strong {
+  background: rgba(10, 10, 16, 0.88);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.cinema-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.cinema-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cinema-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+
+.cinema-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom video timeline & volume slider */
+input[type='range'].cinema-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].cinema-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+input[type='range'].cinema-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 999px;
+  background: #e53955;
+  margin-top: -4.5px;
+  box-shadow: 0 0 12px rgba(229, 57, 85, 0.7);
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].cinema-range:hover::-webkit-slider-thumb {
+  transform: scale(1.22);
+}
+
+/* Subtitle styling */
+video::cue {
+  background: rgba(6, 6, 10, 0.78);
+  color: #f8fafc;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.02rem;
+  line-height: 1.45;
+  padding: 0.18em 0.45em;
+  border-radius: 6px;
+}
+
+.vignette-overlay {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 42%,
+    rgba(4, 4, 8, 0.55) 100%
+  );
+  pointer-events: none;
+}

@@ -1,0 +1,17 @@
+port: 7880
+rtc:
+  port_range_start: 50000
+  port_range_end: 50100
+  tcp_port: 7881
+  use_external_ip: false
+
+keys:
+  devkey: secret_change_me_min_32_chars_long_1234
+
+logging:
+  level: info
+
+room:
+  auto_create: true
+  max_participants: 24
+  empty_timeout: 300

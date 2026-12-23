@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Builds
+dist/
+frontend/dist/
+frontend/dist-ssr/
+
+# Local secrets & runtime data
+.env
+.env.local
+backend/.env
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/media/*
+backend/data/posters/*
+backend/data/subtitles/*
+!backend/data/media/.gitkeep
+!backend/data/posters/.gitkeep
+!backend/data/subtitles/.gitkeep
+
+# OS & Editors
+.DS_Store
+*.log
+.vscode/
+.idea/
