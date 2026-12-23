@@ -15,7 +15,7 @@ class Settings(BaseSettings):
     afterdark_env: str = "development"
     secret_key: str = "afterdark-dev-secret-change-in-production-0f91a2"
     cors_origins: str = (
-        "http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://localhost:8080"
+        "http://localhost:5173,http://127.0.0.1:5173,http://localhost:5180,http://127.0.0.1:5180,http://localhost:4173,http://localhost:8080"
     )
 
     database_url: str = f"sqlite:///{BASE_DIR / 'data' / 'afterdark.db'}"

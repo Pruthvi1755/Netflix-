@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           : 'bg-gradient-to-b from-[#06060a]/95 via-[#06060a]/65 to-transparent py-4'
       }`}
     >
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-10 flex items-center justify-between gap-2 lg:gap-4">
         {/* Brand */}
         <button
           onClick={() => onTabChange('home')}
@@ -77,7 +77,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </button>
 
         {/* Nav Links */}
-        <nav className="hidden md:flex items-center gap-1 rounded-full bg-white/[0.04] p-1 border border-white/[0.07]">
+        <nav className="hidden lg:flex items-center gap-1 rounded-full bg-white/[0.04] p-1 border border-white/[0.07]">
           {navItems.map((item) => {
             const active = activeTab === item.id;
             return (
@@ -163,8 +163,8 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
       </div>
 
-      {/* Mobile Nav + Search */}
-      <div className="md:hidden px-4 pt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+      {/* Mobile & Tablet Nav + Search */}
+      <div className="lg:hidden px-4 pt-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
         {navItems.map((item) => {
           const active = activeTab === item.id;
           return (
